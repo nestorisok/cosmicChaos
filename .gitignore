@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+*.o
+*.exe
+
+# Code::Blocks per-user files
+*.depend
+*.layout
+
+# Editor and art-tool backups
+*~
+*autosave*
